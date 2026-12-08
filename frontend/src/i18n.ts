@@ -1,5 +1,9 @@
 export type Lang = 'fr' | 'en' | 'ar'
 export const translations: Record<string, [string, string]> = {
+  'Démo indépendante · Catalogue exploratoire · Crédits accessibles par titre': ['Independent demo · Discovery catalogue · Credits for every track', 'نموذج تجريبي مستقل · مكتبة للاستكشاف · بيانات إسناد لكل مقطع'],
+  'Démo en ligne': ['Online demo', 'عرض تجريبي عبر الإنترنت'],
+  'Votre playlist est enregistrée dans ce navigateur.': ['Your playlist is saved in this browser.', 'تم حفظ قائمتك في هذا المتصفح.'],
+  'Enregistrées dans ce navigateur uniquement. Effacer ses données supprime vos playlists.': ['Saved only in this browser. Clearing its data deletes your playlists.', 'محفوظة في هذا المتصفح فقط. يؤدي مسح بياناته إلى حذف قوائمك.'],
   'Version de démonstration': ['Demo version', 'نسخة تجريبية'],
   'Projet de démonstration indépendant. Ce prototype n’est pas un service officiel de Sorbonne Université Abu Dhabi et n’a pas reçu l’aval de l’Université.': ['Independent demonstration project. This prototype is not an official Sorbonne University Abu Dhabi service and has not been endorsed by the University.', 'مشروع تجريبي مستقل. هذا النموذج الأولي ليس خدمة رسمية لجامعة السوربون أبوظبي ولم يحصل على اعتماد الجامعة.'],
   'Chanson & francophonie': ['Songs & Francophone voices', 'أغانٍ وأصوات فرنكوفونية'],

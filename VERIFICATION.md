@@ -12,3 +12,7 @@
 - Arabe : direction RTL vérifiée ; contrôle à 390 px de largeur sans débordement horizontal du document ; menu de navigation défilant horizontalement. Préférence de langue conservée dans le navigateur.
 
 Limites : fichiers musicaux non téléchargés en bibliothèque locale ; catalogue non écouté intégralement ; pas de validation juridique institutionnelle ni de validation éditoriale des paroles ; aucun flux Icecast ni diffusion publique activés. Aucun nouveau service externe payant ou moteur d’IA requis.
+
+## GitHub Pages — 8 décembre 2026
+
+Compilation statique sous `/SUAD_RADIO/`. Lecture réelle vérifiée dans le navigateur (audio chargé, progression et pause), export M3U téléchargé, variante de playlist enregistrée dans le navigateur et retrouvée après rechargement, puis supprimée. Les fichiers de configuration privés et les playlists du serveur local ne sont pas publiés. Le bandeau de démonstration indépendante reste visible en français, anglais et arabe.
