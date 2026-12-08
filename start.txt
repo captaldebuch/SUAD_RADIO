@@ -1,0 +1,10 @@
+Sorbonne Radio — version locale du 25 novembre 2026
+
+Double-cliquer sur Lancer-la-radio.command (Mac).
+Ou exécuter npm run build puis npm start.
+Adresse : http://127.0.0.1:3001
+
+Français / English / العربية
+100 pistes libres — cinq playlists de 20 titres.
+Connexion Internet requise pour le son.
+Voir INSTALL.md et DIFFUSION_ET_LICENCES.md.
