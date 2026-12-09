@@ -38,3 +38,13 @@ The live demo runs entirely in the browser. The catalogue, website and deploymen
 Personal playlists are stored only in the visitor’s browser, with no cross-device synchronisation. Clearing browser data removes them. Playlist credits and M3U exports are available directly in the demo.
 
 Pushes to `main` build and deploy the demo using `.github/workflows/pages.yml`. `npm run build:pages --prefix frontend` builds the public version; `npm run build` retains the original local server version. GitHub Pages must use **GitHub Actions** as its publishing source.
+
+## Compose a playlist from a prompt
+
+Enter a word or sentence in French, English or Arabic on the homepage, choose 8, 12 or 20 tracks, then play, save or request another mix. Examples include “coffee in Paris”, “du calme pour travailler sans paroles” and “موسيقى هادئة بدون غناء”. The original five curated playlists remain available below the studio.
+
+This is a browser-based matching prototype, not generative AI. Multilingual mood keywords, artist names and track titles rank the existing licensed catalogue. Explicit “no vocals” and “no piano” requests filter tracks; unrecognised prompts produce a clearly labelled discovery mix. No prompts are sent to an AI provider and no API key is needed. Saving stores the playlist in the browser for the public demo or in the local server for the Mac version.
+
+Displayed tracks include a short rights summary, their licence and access to detailed credits. These summaries are reading aids; the linked licence terms and original source remain authoritative. They do not establish clearance for institutional broadcasting.
+
+Run `npm test --prefix frontend` for multilingual matching, exclusions, alternatives and catalogue integrity tests. GitHub Pages runs these before deployment.

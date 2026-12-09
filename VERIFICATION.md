@@ -16,3 +16,7 @@ Limites : fichiers musicaux non téléchargés en bibliothèque locale ; catalog
 ## GitHub Pages — 8 décembre 2026
 
 Compilation statique sous `/SUAD_RADIO/`. Lecture réelle vérifiée dans le navigateur (audio chargé, progression et pause), export M3U téléchargé, variante de playlist enregistrée dans le navigateur et retrouvée après rechargement, puis supprimée. Les fichiers de configuration privés et les playlists du serveur local ne sont pas publiés. Le bandeau de démonstration indépendante reste visible en français, anglais et arabe.
+
+## Studio par mots-clés — 9 décembre 2026
+
+Tests automatisés : français/anglais/arabe, concentration et énergie, sans voix/sans piano, artistes, découverte explicite, variantes et unicité des pistes. Navigateur : génération 8/12 titres, lecture réelle et pause, sauvegarde et présence après rechargement, suppression du test, résumé des droits par piste, affichage arabe à 390 px sans débordement. Les notices d’indépendance et les liens de licence sont conservés.
